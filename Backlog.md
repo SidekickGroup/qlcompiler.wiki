@@ -1,3 +1,13 @@
+## Version History
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|30/10/2017|1.0|Creating document structure|João Pedro Sconetto|
+|30/10/2017|1.1|Minimal Changes|Miguel Pimentel|
+|01/11/2017|1.1|Updating Backlog|Miguel Pimentel|
+
+## Backlog
+
 Below are listed all the features initially proposed for the qlcompiler:
 
 - [ ] Emit Python code by converting the quick lambdas into regular lambdas.
