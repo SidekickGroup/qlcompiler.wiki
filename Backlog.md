@@ -4,7 +4,6 @@
 |:----:|:------:|:---------:|:-----:|
 |30/10/2017|1.0|Creating document structure|João Pedro Sconetto|
 |30/10/2017|1.1|Minimal Changes|Miguel Pimentel|
-|01/11/2017|1.1|Updating Backlog|Miguel Pimentel|
 
 ## Backlog
 
