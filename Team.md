@@ -1,6 +1,14 @@
+
+## Version History
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+|30/10/2017|1.0|Creating document structure|João Pedro Sconetto|
+|30/10/2017|1.1|Minimal Changes|Miguel Pimentel|
+
 Below are listed all the members of the development group, who helped to build and evolve the qlcompiler. 
 
-| Name | UnB Registration Number | GitHub User |
+| Name | Academic Register (UnB) | GitHub|
 | --- | --- | --- |
 | Diego Barbosa da Mota França | 14/0136355 | [@Diego-BF](https://github.com/Diego-BF) |
 | João Guilherme Silva de Meneses de Paula | 13/0011126 | [@joaaogui](https://github.com/joaaogui) |
