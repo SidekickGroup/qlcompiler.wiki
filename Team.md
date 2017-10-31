@@ -6,6 +6,9 @@
 |30/10/2017|1.0|Creating document structure|João Pedro Sconetto|
 |30/10/2017|1.1|Minimal Changes|Miguel Pimentel|
 
+
+## Development Team
+
 Below are listed all the members of the development group, who helped to build and evolve the qlcompiler. 
 
 | Name | Academic Register (UnB) | GitHub|
