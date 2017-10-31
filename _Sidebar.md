@@ -8,7 +8,7 @@
 
 **Development Management**
 
-* [Team]()
+* [Team](https://github.com/SidekickGroup/qlcompiler/wiki/Team)
 
 ----
 **Environment Setup**
