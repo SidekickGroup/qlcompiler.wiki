@@ -19,3 +19,6 @@ As said before, this compiler aims to emit Javascript(ES6) from python(3.0). To 
 * **Evaluate**: Process where the AST is manipulated to a final state, in this stage we got the final product. This process is also called evaluation
 
 
+## References
+
+* Jay Conrod, A simple compiler from scratch. http://jayconrod.com/posts/37/a-simple-interpreter-from-scratch-in-python-part-1, acessed in 25/10/2017.
