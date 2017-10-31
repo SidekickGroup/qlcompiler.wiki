@@ -4,23 +4,23 @@
 
 **_Sprints_**
 
-* [**_Sprint_ 1**](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Sprint-0)
+* [**_Sprint_ 1**]()
 
 **Development Management**
 
-* [Papéis](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Papeis)
+* [Team]()
 
 ----
-**Environment Set Up**
+**Environment Setup**
 
-* [Configuração de ambiente para Ubuntu 16.04](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Configuração-de-ambiente-(Ubuntu-16.04))
-* [Configuração de ambiente para macOS Sierra](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Configuração-de-ambiente-(macOS-Sierra))
+* [Setup for Ubuntu 16.04]()
+* [Setup for Sierra]()
 
 ----  
 
 **Background**  
 
-* [Framework x Gems](https://github.com/miguelpimentel/FabricaDeMassas-ChefNery/wiki/Framework-x-Gems)  
+* [Compiler Structure]()  
 
 ----
 **Presentations**
