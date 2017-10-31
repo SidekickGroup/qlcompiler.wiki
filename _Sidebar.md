@@ -22,7 +22,7 @@
 
 **Background**  
 
-* [Compiler Structure]()  
+* [Compiler Structure](https://github.com/SidekickGroup/qlcompiler/wiki/Compiler-Structure)  
 
 ----
 **Presentations**
