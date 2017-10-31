@@ -1,6 +1,6 @@
 ## qlcompiler 
 
-qlcompiler is  project build for [Fábio Mendes](github.com/fabiommendes) as final project in fundamentals of compilers. This project aims to create a compiler that emit javascript(ES 6) from python 3.
+qlcompiler is  project build for the professor [Fábio Mendes](github.com/fabiommendes) as final project in fundamentals of compilers. This project aims to create a compiler that emit javascript(ES 6) from python 3.
 
 
 ## Team
