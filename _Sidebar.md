@@ -4,8 +4,10 @@
 
 **_Sprints_**
 
+* [Backlog](https://github.com/SidekickGroup/qlcompiler/wiki/Backlog)
 * [**_Sprint_ 1**]()
 
+----
 **Development Management**
 
 * [Team](https://github.com/SidekickGroup/qlcompiler/wiki/Team)
